@@ -4,8 +4,8 @@
   "type": "module",
   "devDependencies": {
     "@cucumber/cucumber": "11.3.0",
-    "@semantic-cucumber/cucumber": "0.1.0",
-    "@semantic-cucumber/system": "0.1.0",
+    "@semantic-cucumber/cucumber": "1.0.0",
+    "@semantic-cucumber/system": "1.0.0",
     "@types/node": "^22.10.0",
     "mysql2": "^3.11.0",
     "tsx": "^4.23.13",
